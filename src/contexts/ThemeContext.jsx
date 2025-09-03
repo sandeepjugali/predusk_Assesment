@@ -7,11 +7,6 @@ export const ThemeProvider = ({ children }) => {
     return localStorage.getItem("theme") || "light";
   });
 
-  // useEffect(() => {
-  //   document.documentElement.classList.toggle("dark", theme === "dark");
-  //   localStorage.setItem("theme", theme);
-  // }, [theme]);
-
   useEffect(() => {
     const root = document.documentElement;
     if (theme === "dark") {
