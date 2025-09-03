@@ -1,0 +1,12 @@
+[
+  {
+    "id": "1",
+    "name": "Summarize Article",
+    "prompt": "Summarize the following text into key bullet points:\n\n{{input}}"
+  },
+  {
+    "id": "2",
+    "name": "Blog Title Generator",
+    "prompt": "Generate 5 catchy blog titles for:"
+  }
+]
